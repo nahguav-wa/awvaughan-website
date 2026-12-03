@@ -92,6 +92,15 @@
 		tab-size: 4;
 	}
 
+	/*
+	 * Let any word break rather than push the page sideways. At 200% text size on
+	 * a 320px phone, "Williamsburg," in the hero title and the email address in
+	 * the footer are wider than the screen.
+	 */
+	body {
+		overflow-wrap: anywhere;
+	}
+
 	/**
 	 * Typography System
 	 * Standardized to 4 sizes and 2 weights:

@@ -97,7 +97,7 @@
 			</div>
 
 			<!-- Controls. The row keeps its height before mount so nothing shifts. -->
-			<div class="mt-8 flex h-11 items-center justify-center gap-4">
+			<div class="mt-8 flex min-h-11 flex-wrap items-center justify-center gap-4">
 				{#if mounted}
 					<button
 						type="button"
