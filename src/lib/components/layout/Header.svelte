@@ -176,7 +176,7 @@
 
 			<!-- Mobile Menu Button -->
 			<button
-				class="p-2 md:hidden"
+				class="p-2.5 md:hidden"
 				onclick={toggleMobileMenu}
 				aria-label="Toggle navigation menu"
 				aria-expanded={mobileMenuOpen}
@@ -191,12 +191,12 @@
 	{#if mobileMenuOpen}
 		<div id="mobile-navigation" class="border-t border-gray-200 bg-white shadow-lg md:hidden">
 			<nav aria-label="Mobile navigation">
-				<ul class="container mx-auto space-y-4 px-4 py-4">
+				<ul class="container mx-auto space-y-1 px-4 py-4">
 					{#each navLinks as link (link.href)}
 						<li>
 							<a
 								href={link.href}
-								class="block text-base font-bold text-gray-800 transition-colors hover:text-primary-800"
+								class="block py-2.5 text-base font-bold text-gray-800 transition-colors hover:text-primary-800"
 								onclick={toggleMobileMenu}
 								aria-current={page.url.pathname === link.href ? 'page' : undefined}
 							>

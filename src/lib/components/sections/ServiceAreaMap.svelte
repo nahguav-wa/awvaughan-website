@@ -103,7 +103,7 @@
 				<li>
 					<button
 						type="button"
-						class="w-full rounded-sm px-2 py-1 text-left text-base font-normal transition-colors focus:ring-2 focus:ring-primary-500 focus:outline-none {locality.geoid ===
+						class="w-full rounded-sm px-2 py-1 text-left text-base font-normal transition-colors focus:ring-2 focus:ring-primary-500 focus:outline-none pointer-coarse:py-2.5 {locality.geoid ===
 						activeGeoid
 							? 'bg-primary-500 text-dark-gray'
 							: 'text-gray-600 hover:bg-gray-100'}"

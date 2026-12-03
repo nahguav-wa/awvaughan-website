@@ -34,7 +34,10 @@
 		{service.description}
 	</p>
 	<!-- Learn more link - base size, bold weight -->
-	<a href={service.href} class="text-base font-bold text-primary-800 hover:text-primary-900">
+	<a
+		href={service.href}
+		class="-my-2.5 inline-block py-2.5 text-base font-bold text-primary-800 hover:text-primary-900"
+	>
 		Learn More →
 	</a>
 </Card>
