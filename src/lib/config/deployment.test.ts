@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { SECURITY_HEADERS } from './security-headers';
 import { META_PIXEL_ID, ROUTES, SITE_URL } from './constants';
 import { serviceDetails } from '$lib/data/services';
@@ -188,5 +188,34 @@ describe('canonical origin', () => {
 
 	it('is the origin robots.txt points at', () => {
 		expect(read('static/robots.txt')).toContain(`Sitemap: ${SITE_URL}/sitemap.xml`);
+	});
+});
+
+describe('brand orange contrast', () => {
+	// #ff9e00 is 2.1:1 against white, so it fails AA as a text colour and as a
+	// background for white text. Text on the fill is text-dark-gray (7.4:1) and
+	// orange text on a light surface is text-primary-800 (5.5:1).
+	const srcDir = new URL('../../', import.meta.url);
+	const lines = readdirSync(srcDir, { recursive: true })
+		.map(String)
+		.filter((file) => file.endsWith('.svelte'))
+		.flatMap((file) =>
+			readFileSync(new URL(file, srcDir), 'utf8')
+				.split('\n')
+				.map((line, i) => ({ where: `${file}:${i + 1}`, line }))
+		);
+
+	it('never puts white text on the orange fill', () => {
+		const bad = lines.filter(({ line }) => /bg-primary-500/.test(line) && /text-white/.test(line));
+		expect(bad.map((l) => l.where)).toEqual([]);
+	});
+
+	it('never uses orange as the colour of styled text', () => {
+		// Bare icons are decorative and exempt; anything with a size or weight is text.
+		const bad = lines.filter(
+			({ line }) =>
+				/text-primary-500/.test(line) && /font-(bold|normal)|text-(sm|base|lg|xl)/.test(line)
+		);
+		expect(bad.map((l) => l.where)).toEqual([]);
 	});
 });
