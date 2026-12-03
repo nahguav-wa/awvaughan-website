@@ -97,29 +97,33 @@
 			</div>
 
 			<!-- Controls. The row keeps its height before mount so nothing shifts. -->
-			<div class="mt-8 flex h-10 items-center justify-center gap-4">
+			<div class="mt-8 flex min-h-11 flex-wrap items-center justify-center gap-4">
 				{#if mounted}
 					<button
 						type="button"
 						onclick={() => goTo(activePage - 1)}
 						disabled={activePage === 0}
 						aria-label="Previous services"
-						class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-900 shadow-md transition hover:bg-primary-500 hover:text-white disabled:pointer-events-none disabled:opacity-40"
+						class="flex h-11 w-11 items-center justify-center rounded-full bg-white text-gray-900 shadow-md transition hover:bg-primary-500 hover:text-dark-gray disabled:pointer-events-none disabled:opacity-40"
 					>
 						<ChevronLeft size={20} aria-hidden="true" />
 					</button>
 
-					<div class="flex items-center gap-2">
+					<div class="flex items-center">
 						{#each { length: pageCount }, page (page)}
 							<button
 								type="button"
 								onclick={() => goTo(page)}
 								aria-label="Go to services {page + 1} of {pageCount}"
 								aria-current={activePage === page ? 'true' : undefined}
-								class="h-2.5 rounded-full transition-all {activePage === page
-									? 'w-6 bg-primary-500'
-									: 'w-2.5 bg-gray-300 hover:bg-gray-400'}"
-							></button>
+								class="group flex h-11 items-center justify-center px-2"
+							>
+								<span
+									class="h-2.5 rounded-full transition-all {activePage === page
+										? 'w-6 bg-primary-500'
+										: 'w-2.5 bg-gray-300 group-hover:bg-gray-400'}"
+								></span>
+							</button>
 						{/each}
 					</div>
 
@@ -128,7 +132,7 @@
 						onclick={() => goTo(activePage + 1)}
 						disabled={activePage === pageCount - 1}
 						aria-label="Next services"
-						class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-gray-900 shadow-md transition hover:bg-primary-500 hover:text-white disabled:pointer-events-none disabled:opacity-40"
+						class="flex h-11 w-11 items-center justify-center rounded-full bg-white text-gray-900 shadow-md transition hover:bg-primary-500 hover:text-dark-gray disabled:pointer-events-none disabled:opacity-40"
 					>
 						<ChevronRight size={20} aria-hidden="true" />
 					</button>

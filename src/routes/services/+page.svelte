@@ -26,6 +26,7 @@
 -->
 <Section variant="white">
 	<div class="mx-auto max-w-4xl">
+		<h2 class="sr-only">Our services</h2>
 		<div class="grid gap-8 md:grid-cols-2">
 			{#each services as service (service.title)}
 				<ServiceCard {service} />
@@ -46,7 +47,7 @@
 			<div>
 				<div class="flex items-start gap-6">
 					<div
-						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-white"
+						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-dark-gray"
 					>
 						1
 					</div>
@@ -72,7 +73,7 @@
 			<div>
 				<div class="flex items-start gap-6">
 					<div
-						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-white"
+						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-dark-gray"
 					>
 						2
 					</div>
@@ -98,7 +99,7 @@
 			<div>
 				<div class="flex items-start gap-6">
 					<div
-						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-white"
+						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-dark-gray"
 					>
 						3
 					</div>
@@ -124,7 +125,7 @@
 			<div>
 				<div class="flex items-start gap-6">
 					<div
-						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-white"
+						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-dark-gray"
 					>
 						4
 					</div>
@@ -150,7 +151,7 @@
 			<div>
 				<div class="flex items-start gap-6">
 					<div
-						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-white"
+						class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-xl font-bold text-dark-gray"
 					>
 						5
 					</div>
@@ -188,7 +189,7 @@
 		<div class="flex flex-col justify-center gap-4 sm:flex-row">
 			<a
 				href="/contact"
-				class="inline-block rounded-lg bg-primary-500 px-8 py-3 text-base font-bold text-white transition-colors hover:bg-primary-600"
+				class="inline-block rounded-lg bg-primary-500 px-8 py-3 text-base font-bold text-dark-gray transition-colors hover:bg-primary-600"
 			>
 				Contact Us
 			</a>

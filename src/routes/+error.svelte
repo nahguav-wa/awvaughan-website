@@ -27,7 +27,7 @@
 
 <Section variant="gray">
 	<div class="mx-auto max-w-2xl text-center">
-		<p class="mb-4 text-xl font-bold text-primary-500">{page.status}</p>
+		<p class="mb-4 text-xl font-bold text-primary-800">{page.status}</p>
 		<h1 class="mb-6 font-bold text-gray-900">
 			{#if page.status === 404}
 				Page Not Found
@@ -49,7 +49,7 @@
 		</div>
 		<p class="mt-8 text-base font-normal text-gray-500">
 			Or call us directly at
-			<a href={COMPANY_INFO.phoneHref} class="font-bold text-primary-500 hover:text-primary-600">
+			<a href={COMPANY_INFO.phoneHref} class="font-bold text-primary-800 hover:text-primary-900">
 				{COMPANY_INFO.phone}
 			</a>
 		</p>

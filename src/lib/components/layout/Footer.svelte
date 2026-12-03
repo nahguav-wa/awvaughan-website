@@ -93,8 +93,8 @@
 				<h4 class="mb-4 text-lg font-bold">Follow Us</h4>
 				<SocialMediaIcons
 					iconSize="w-6 h-6"
-					containerClass="flex gap-4 flex-wrap"
-					iconClass="text-gray-400 hover:text-white transition-colors"
+					containerClass="-ml-2.5 flex flex-wrap"
+					iconClass="p-2.5 text-gray-400 hover:text-white transition-colors"
 				/>
 			</div>
 		</div>

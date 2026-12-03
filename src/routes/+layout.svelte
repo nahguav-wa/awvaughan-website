@@ -84,7 +84,7 @@
 	-->
 	<a
 		href="#main-content"
-		class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-md focus:bg-primary-500 focus:px-4 focus:py-2 focus:text-white"
+		class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-md focus:bg-primary-500 focus:px-4 focus:py-2 focus:text-dark-gray"
 	>
 		Skip to main content
 	</a>

@@ -30,6 +30,22 @@
 	--text-h3: 1.25rem;
 	--text-h3--line-height: 1.4;
 
+	/*
+	 * Hero scroll cue: a soft ease-out nudge, three times after the headline has
+	 * landed, then still. The bounce it replaces looped forever.
+	 */
+	--animate-scroll-cue: scroll-cue 2.4s cubic-bezier(0.16, 1, 0.3, 1) 1.5s 3;
+
+	@keyframes scroll-cue {
+		0%,
+		100% {
+			transform: translateY(0);
+		}
+		40% {
+			transform: translateY(0.5rem);
+		}
+	}
+
 	/* Z-index scale */
 	--z-index-100: 100;
 
@@ -76,6 +92,15 @@
 		tab-size: 4;
 	}
 
+	/*
+	 * Let any word break rather than push the page sideways. At 200% text size on
+	 * a 320px phone, "Williamsburg," in the hero title and the email address in
+	 * the footer are wider than the screen.
+	 */
+	body {
+		overflow-wrap: anywhere;
+	}
+
 	/**
 	 * Typography System
 	 * Standardized to 4 sizes and 2 weights:
@@ -104,6 +129,32 @@
 
 	h3 {
 		@apply text-h3 font-bold tracking-wide dark:text-white;
+	}
+
+	/*
+	 * Line breaks and measure.
+	 * Paragraphs sit in containers up to max-w-4xl, which on a desktop screen runs
+	 * past 100 characters per line. 65ch caps it near 80 characters, and
+	 * centred blocks keep their centring because the capped box auto-margins.
+	 * balance/pretty are progressive: browsers that ignore them wrap as before.
+	 */
+	p {
+		max-inline-size: 65ch;
+	}
+
+	:where(.text-center) p {
+		margin-inline: auto;
+	}
+
+	p,
+	li {
+		text-wrap: pretty;
+	}
+
+	h1,
+	h2,
+	h3 {
+		text-wrap: balance;
 	}
 
 	/* Tables - Base size, regular weight */

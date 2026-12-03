@@ -19,8 +19,8 @@
 
 	let {
 		iconSize = 'w-5 h-5',
-		containerClass = 'flex gap-4',
-		iconClass = 'w-10 h-10 bg-gray-200 text-gray-700 rounded-lg flex items-center justify-center hover:bg-primary-500 hover:text-white transition-colors'
+		containerClass = 'flex flex-wrap gap-4',
+		iconClass = 'w-11 h-11 bg-gray-200 text-gray-700 rounded-lg flex items-center justify-center hover:bg-primary-500 hover:text-dark-gray transition-colors'
 	}: Props = $props();
 </script>
 

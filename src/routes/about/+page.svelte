@@ -145,14 +145,14 @@
 			and Middle Peninsula. Not sure whether you are in range?
 			<a
 				href={ROUTES.serviceArea}
-				class="font-bold text-primary-500 underline transition-colors hover:text-primary-600"
+				class="font-bold text-primary-800 underline transition-colors hover:text-primary-900"
 			>
 				See the full service area map
 			</a>, or call and ask — if we can get there, we will.
 		</p>
 		<a
 			href="/contact"
-			class="inline-block rounded-lg bg-primary-500 px-8 py-3 text-base font-bold text-white transition-colors hover:bg-primary-600"
+			class="inline-block rounded-lg bg-primary-500 px-8 py-3 text-base font-bold text-dark-gray transition-colors hover:bg-primary-600"
 		>
 			Contact Us
 		</a>
