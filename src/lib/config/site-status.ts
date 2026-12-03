@@ -9,4 +9,4 @@
  *
  * Set to false, then commit and push to `main`, to bring the full site back.
  */
-export const UNDER_CONSTRUCTION = false;
+export const UNDER_CONSTRUCTION = true;
