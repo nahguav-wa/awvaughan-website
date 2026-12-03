@@ -114,7 +114,7 @@
 	</div>
 
 	<!-- Scroll Indicator (animated; suppressed by prefers-reduced-motion) -->
-	<div class="absolute bottom-8 left-1/2 -translate-x-1/2 transform animate-bounce">
+	<div class="absolute bottom-8 left-1/2 -translate-x-1/2 transform animate-scroll-cue">
 		<svg
 			class="h-6 w-6 text-white"
 			fill="none"

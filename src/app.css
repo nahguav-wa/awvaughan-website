@@ -30,6 +30,22 @@
 	--text-h3: 1.25rem;
 	--text-h3--line-height: 1.4;
 
+	/*
+	 * Hero scroll cue: a soft ease-out nudge, three times after the headline has
+	 * landed, then still. The bounce it replaces looped forever.
+	 */
+	--animate-scroll-cue: scroll-cue 2.4s cubic-bezier(0.16, 1, 0.3, 1) 1.5s 3;
+
+	@keyframes scroll-cue {
+		0%,
+		100% {
+			transform: translateY(0);
+		}
+		40% {
+			transform: translateY(0.5rem);
+		}
+	}
+
 	/* Z-index scale */
 	--z-index-100: 100;
 
