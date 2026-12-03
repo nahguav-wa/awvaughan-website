@@ -106,6 +106,33 @@
 		@apply text-h3 font-bold tracking-wide dark:text-white;
 	}
 
+	/*
+	 * Line breaks and measure.
+	 * Prose sits in containers up to max-w-4xl, which on a desktop screen runs
+	 * past 100 characters per line. 65ch caps it near 80 characters, and
+	 * centred blocks keep their centring because the capped box auto-margins.
+	 * balance/pretty are progressive: browsers that ignore them wrap as before.
+	 */
+	p,
+	ul {
+		max-inline-size: 65ch;
+	}
+
+	:where(.text-center) p {
+		margin-inline: auto;
+	}
+
+	p,
+	li {
+		text-wrap: pretty;
+	}
+
+	h1,
+	h2,
+	h3 {
+		text-wrap: balance;
+	}
+
 	/* Tables - Base size, regular weight */
 	table {
 		@apply text-base font-normal tracking-wide dark:text-white;

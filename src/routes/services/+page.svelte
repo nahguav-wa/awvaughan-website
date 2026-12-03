@@ -26,6 +26,7 @@
 -->
 <Section variant="white">
 	<div class="mx-auto max-w-4xl">
+		<h2 class="sr-only">Our services</h2>
 		<div class="grid gap-8 md:grid-cols-2">
 			{#each services as service (service.title)}
 				<ServiceCard {service} />
