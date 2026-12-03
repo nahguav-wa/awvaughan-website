@@ -206,6 +206,7 @@ describe('brand orange contrast', () => {
 		);
 
 	it('never puts white text on the orange fill', () => {
+		// shortcut: checks one line at a time, upgrade to a Svelte parser if class: directives start carrying colours
 		const bad = lines.filter(({ line }) => /bg-primary-500/.test(line) && /text-white/.test(line));
 		expect(bad.map((l) => l.where)).toEqual([]);
 	});
@@ -214,7 +215,7 @@ describe('brand orange contrast', () => {
 		// Bare icons are decorative and exempt; anything with a size or weight is text.
 		const bad = lines.filter(
 			({ line }) =>
-				/text-primary-500/.test(line) && /font-(bold|normal)|text-(sm|base|lg|xl)/.test(line)
+				/text-primary-[1-7]00/.test(line) && /font-(bold|normal)|text-(sm|base|lg|xl)/.test(line)
 		);
 		expect(bad.map((l) => l.where)).toEqual([]);
 	});
