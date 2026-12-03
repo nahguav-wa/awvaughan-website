@@ -34,7 +34,7 @@
 		{service.description}
 	</p>
 	<!-- Learn more link - base size, bold weight -->
-	<a href={service.href} class="text-base font-bold text-primary-500 hover:text-primary-600">
+	<a href={service.href} class="text-base font-bold text-primary-800 hover:text-primary-900">
 		Learn More →
 	</a>
 </Card>

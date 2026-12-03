@@ -248,7 +248,7 @@
 					<!-- Phone -->
 					<div class="flex items-center gap-4">
 						<div
-							class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-white"
+							class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-dark-gray"
 						>
 							<Phone class="h-5 w-5" aria-hidden="true" />
 						</div>
@@ -256,7 +256,7 @@
 							<h3 class="mb-1 text-gray-900">Phone</h3>
 							<a
 								href={COMPANY_INFO.phoneHref}
-								class="text-base font-normal text-primary-500 hover:text-primary-600"
+								class="text-base font-normal text-primary-800 hover:text-primary-900"
 							>
 								{COMPANY_INFO.phone}
 							</a>
@@ -266,7 +266,7 @@
 					<!-- Email -->
 					<div class="flex items-center gap-4">
 						<div
-							class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-white"
+							class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-dark-gray"
 						>
 							<Mail class="h-5 w-5" aria-hidden="true" />
 						</div>
@@ -274,7 +274,7 @@
 							<h3 class="mb-1 text-gray-900">Email</h3>
 							<a
 								href={COMPANY_INFO.emailHref}
-								class="text-base font-normal text-primary-500 hover:text-primary-600"
+								class="text-base font-normal text-primary-800 hover:text-primary-900"
 							>
 								{COMPANY_INFO.email}
 							</a>
@@ -284,7 +284,7 @@
 					<!-- Location -->
 					<div class="flex items-center gap-4">
 						<div
-							class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-white"
+							class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500 text-dark-gray"
 						>
 							<MapPin class="h-5 w-5" aria-hidden="true" />
 						</div>
@@ -367,7 +367,7 @@
 								autocomplete="given-name"
 								bind:value={formData.firstName}
 								required
-								class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal focus:border-transparent focus:ring-2 focus:ring-primary-500"
+								class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal placeholder:text-gray-500 focus:border-transparent focus:ring-2 focus:ring-primary-500"
 								placeholder="John"
 								disabled={formState === 'submitting'}
 							/>
@@ -385,7 +385,7 @@
 								autocomplete="family-name"
 								bind:value={formData.lastName}
 								required
-								class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal focus:border-transparent focus:ring-2 focus:ring-primary-500"
+								class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal placeholder:text-gray-500 focus:border-transparent focus:ring-2 focus:ring-primary-500"
 								placeholder="Doe"
 								disabled={formState === 'submitting'}
 							/>
@@ -403,7 +403,7 @@
 							name="company"
 							autocomplete="organization"
 							bind:value={formData.company}
-							class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal focus:border-transparent focus:ring-2 focus:ring-primary-500"
+							class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal placeholder:text-gray-500 focus:border-transparent focus:ring-2 focus:ring-primary-500"
 							placeholder="Your company (optional)"
 							disabled={formState === 'submitting'}
 						/>
@@ -421,7 +421,7 @@
 							autocomplete="email"
 							bind:value={formData.email}
 							required
-							class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal focus:border-transparent focus:ring-2 focus:ring-primary-500"
+							class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal placeholder:text-gray-500 focus:border-transparent focus:ring-2 focus:ring-primary-500"
 							placeholder="your.email@example.com"
 							disabled={formState === 'submitting'}
 						/>
@@ -436,7 +436,7 @@
 							name="phone"
 							autocomplete="tel"
 							bind:value={formData.phone}
-							class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal focus:border-transparent focus:ring-2 focus:ring-primary-500"
+							class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal placeholder:text-gray-500 focus:border-transparent focus:ring-2 focus:ring-primary-500"
 							placeholder="(757) 555-1234"
 							disabled={formState === 'submitting'}
 						/>
@@ -452,7 +452,7 @@
 							id="subject"
 							name="subject"
 							bind:value={formData.subject}
-							class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal focus:border-transparent focus:ring-2 focus:ring-primary-500"
+							class="w-full rounded-lg border border-gray-300 px-4 py-3 text-base font-normal placeholder:text-gray-500 focus:border-transparent focus:ring-2 focus:ring-primary-500"
 							placeholder="What can we help you with?"
 							disabled={formState === 'submitting'}
 						/>
@@ -469,7 +469,7 @@
 							bind:value={formData.message}
 							required
 							rows="6"
-							class="w-full resize-y rounded-lg border border-gray-300 px-4 py-3 text-base font-normal focus:border-transparent focus:ring-2 focus:ring-primary-500"
+							class="w-full resize-y rounded-lg border border-gray-300 px-4 py-3 text-base font-normal placeholder:text-gray-500 focus:border-transparent focus:ring-2 focus:ring-primary-500"
 							placeholder="Tell us about your project..."
 							disabled={formState === 'submitting'}
 						></textarea>
@@ -506,7 +506,7 @@
 						<button
 							type="submit"
 							disabled={submitDisabled}
-							class="w-full rounded-lg bg-primary-500 px-8 py-3 text-base font-bold text-white transition-colors hover:bg-primary-600 disabled:cursor-not-allowed disabled:bg-gray-400"
+							class="w-full rounded-lg bg-primary-500 px-8 py-3 text-base font-bold text-dark-gray transition-colors hover:bg-primary-600 disabled:cursor-not-allowed disabled:bg-gray-400"
 						>
 							{formState === 'submitting' ? 'Sending...' : 'Send Message'}
 						</button>

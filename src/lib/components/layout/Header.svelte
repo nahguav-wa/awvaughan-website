@@ -155,7 +155,9 @@
 						<li>
 							<a
 								href={link.href}
-								class="rounded-sm text-base font-bold transition-colors duration-200 hover:text-primary-500 focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:outline-none"
+								class="rounded-sm text-base font-bold transition-colors duration-200 {isTransparent
+									? 'hover:text-primary-400'
+									: 'hover:text-primary-800'} focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:outline-none"
 								class:text-white={isTransparent}
 								class:text-gray-800={!isTransparent}
 								aria-current={page.url.pathname === link.href ? 'page' : undefined}
@@ -194,7 +196,7 @@
 						<li>
 							<a
 								href={link.href}
-								class="block text-base font-bold text-gray-800 transition-colors hover:text-primary-500"
+								class="block text-base font-bold text-gray-800 transition-colors hover:text-primary-800"
 								onclick={toggleMobileMenu}
 								aria-current={page.url.pathname === link.href ? 'page' : undefined}
 							>

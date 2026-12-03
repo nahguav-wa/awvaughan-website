@@ -52,7 +52,7 @@
 			or you have a larger job that makes the drive worth it — call
 			<a
 				href={COMPANY_INFO.phoneHref}
-				class="font-bold text-primary-500 underline transition-colors hover:text-primary-600"
+				class="font-bold text-primary-800 underline transition-colors hover:text-primary-900"
 			>
 				{COMPANY_INFO.phone}
 			</a>

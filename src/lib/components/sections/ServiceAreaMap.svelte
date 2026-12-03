@@ -105,7 +105,7 @@
 						type="button"
 						class="w-full rounded-sm px-2 py-1 text-left text-base font-normal transition-colors focus:ring-2 focus:ring-primary-500 focus:outline-none {locality.geoid ===
 						activeGeoid
-							? 'bg-primary-500 text-white'
+							? 'bg-primary-500 text-dark-gray'
 							: 'text-gray-600 hover:bg-gray-100'}"
 						aria-label="Show {fullName(locality.name, locality.kind)} on the map"
 						aria-pressed={locality.geoid === activeGeoid}
